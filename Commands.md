@@ -1,9 +1,9 @@
-The main command is "/gmp".
+*There is commands of GlobalMarketPlus. The main command is "/gmp"*
 
 ---
 # Basic commands
 
-### Usage: /market [subcommands]
+### Usage: /market 
 - help | Commands help
 - gui [Merchandise Type] [Page] | Open global market GUI
 - sell [Price] [Amount] | Sell item in your hand
@@ -12,7 +12,7 @@ The main command is "/gmp".
 - sellInventory [Price] | Open sell inventory (Sell items in bulk)
 - buyInventory [Deposit] | Open buy inventory (Purchase items in bulk)
 
-### Usage: /money [subcommands]
+### Usage: /money 
 - help | Commands help
 - info [Player] | View a player's balance
 - pay [Player] [Amount] | Pay a certain amount to a player
@@ -21,7 +21,7 @@ The main command is "/gmp".
 - take [Player] [Amount] | Give a certain balance to a player
 - currency [Currency] [Player] | Set up a personal currency system
 
-### Usage: /merchandise [subcommands]
+### Usage: /merchandise 
 - help | Commands help
 - gui [UID] | Open the GUI for merchandise editing
 - set [UID]  | Edit a parameter's value of merchandise
@@ -30,12 +30,12 @@ The main command is "/gmp".
 - list [Page] [selling/purchasing] | List all of available merchandises
 - listall [Page] [selling/purchasing] | List all of merchandises
 
-### Usage: /transaction [subcommands]
+### Usage: /transaction 
 - help | Commands help
 - gui [UID] [Amount] | Open transaction GUI
 - confirm [UID] [Amount] | Confirm a transaction
 
-### Usage: /profile [subcommands]
+### Usage: /profile 
 - help | Commands help
 - gui | Open profile GUI
 - select [Player] | Select a player
@@ -43,7 +43,7 @@ The main command is "/gmp".
 - info | View profile information
 - refresh [Player] | Refresh profile
 
-### Usage: /mailbox [subcommands]
+### Usage: /mailbox 
 - help | Commands help
 - gui [Page] [Player] | Open mailbox GUI
 - list [Page] [Player] | List all of mails
@@ -52,7 +52,7 @@ The main command is "/gmp".
 - delete [UID]/all [Player] | Delete a mail
 - select [Player] | Select a player
 
-### Usage: /category [subcommands]
+### Usage: /category 
 - help | Commands help
 - list | List all of categories
 - set [Category] [Player] | Set the player's category
@@ -63,13 +63,13 @@ The main command is "/gmp".
 ---
 # Special commands
 
-### Usage: /gmp gui [subcommands]
+### Usage: /gmp gui 
 - help | Commands help
 - list | List all of GUIs
 - open [GUI] [Player] [JSON] | Open specified GUI
 - back | Return to the last open GUI (only in GUI)
 
-### Usage: /gmp admin [subcommands]
+### Usage: /gmp admin 
 - help | Commands help
 - item | Manage and view serialized items
 - cache | View and manage cached data
