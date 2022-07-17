@@ -1,5 +1,3 @@
-# Configuration files of GlobalMarketPlus
-
 ### Main configuration files
 * **Config.yml**
   - *Plugin's core configuration file*
