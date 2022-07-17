@@ -1,0 +1,57 @@
+# Configuration files of GlobalMarketPlus
+
+### Main configuration files
+* **Config.yml**
+  - *Plugin's core configuration file*
+* **GlobalMarket.yml**
+  - *Global market settings*
+* **Mailbox.yml**
+  - *Mailbox parameter settings*
+* **Merchant.yml**
+  - *Player profile settings*
+* **Groups.yml**
+  - *User groups settings*
+* **Categories.yml**
+  - *Categories settings*
+* **Alias.yml**
+  - *Command alias settings*
+* **ItemBlacklist.yml**
+  - *Stores a list of item blacklists*
+* **SerializedItems.yml**
+  - *Stores a list of serialized items*
+
+---
+# Folders
+
+## MessageConfigs
+* **Messages.yml**
+  - *All text format, command messages are here*
+* **Items.yml**
+  - *Display name of all items (different languages)*
+* ### JsonComponents (Folder)
+  * **AdminCommands.yml**
+    - *JSON components of ommand "/gmp admin"*
+  * **CategoryCommands.yml**
+    - *JSON components of ommand "/gmp category"*
+  * **GUICommands.yml**
+    - *JSON components of ommand "/gmp gui"*
+  * **MailboxCommands.yml**
+    - *JSON components of ommand "/gmp mailbox"*
+  * **MainCommands.yml**
+    - *JSON components of ommand "/gmp"*
+  * **MarketCommands.yml**
+    - *JSON components of ommand "/gmp market"*
+  * **MerchandiseCommands.yml**
+    - *JSON components of ommand "/gmp merchandise"*
+  * **MoneyCommands.yml**
+    - *JSON components of ommand "/gmp money"*
+  * **ProfileCommands.yml**
+    - *JSON components of ommand "/gmp profile"*
+  * **ReloadCommands.yml**
+    - *JSON components of ommand "/gmp reload"*
+  * **StoreCommands.yml**
+    - *JSON components of ommand "/gmp store"*
+  * **TransactionCommands.yml**
+    - *JSON components of ommand "/gmp transaction"*
+  * **Custom.yml**
+    - *Another special functions' JSON components*
