@@ -1,5 +1,17 @@
 *There is commands of GlobalMarketPlus. The main command is "/gmp"*
 
+# Compass
+- [**/gmp market** | Global Market commands.](https://github.com/TRCStudioDean/GlobalMarketPlus/wiki/Commands#usage-market)
+- [**/gmp money** | Money management commands.](https://github.com/TRCStudioDean/GlobalMarketPlus/wiki/Commands#usage-gmp-money)
+- [**/gmp merchandise** | Merchandises management commands.](https://github.com/TRCStudioDean/GlobalMarketPlus/wiki/Commands#usage-merchandise)
+- [**/gmp transaction** | Transaction commands.](https://github.com/TRCStudioDean/GlobalMarketPlus/wiki/Commands#usage-transaction)
+- [**/gmp profile** | Merchant profile commands.](https://github.com/TRCStudioDean/GlobalMarketPlus/wiki/Commands#usage-profile)
+- [**/gmp mailbox** | Mailbox commands.](https://github.com/TRCStudioDean/GlobalMarketPlus/wiki/Commands#usage-mailbox)
+- [**/gmp category** | Category commands.](https://github.com/TRCStudioDean/GlobalMarketPlus/wiki/Commands#usage-category)
+- [**/gmp gui** | GUI management commands.](https://github.com/TRCStudioDean/GlobalMarketPlus/wiki/Commands#usage-gmp-gui)
+- [**/gmp reload** | Reload plugin or specific functions.](https://github.com/TRCStudioDean/GlobalMarketPlus/wiki/Commands#usage-gmp-reload)
+- [**/gmp admin** | Administrator & Operator commands.](https://github.com/TRCStudioDean/GlobalMarketPlus/wiki/Commands#usage-gmp-admin)
+
 ---
 # Basic commands
 
