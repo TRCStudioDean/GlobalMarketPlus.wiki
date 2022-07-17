@@ -23,6 +23,36 @@
 ---
 # Folders
 
+## GUISettings
+* **BuyInventoryGUI.yml**
+  - *GUI settings of command "/market buyinventory"*
+* **CategoryGUI.yml**
+  - *GUI settings of command "/category gui"*
+* **GlobalMarketGUI.yml**
+  - *GUI settings of command "/market gui"*
+* **MailboxGUI.yml**
+  - *GUI settings of command "/mailbox gui"*
+* **MerchandiseGUI.yml**
+  - *GUI settings of command "/merchandise gui"*
+* **MerchantProfileGUI.yml**
+  - *GUI settings of command "/profile gui"*
+* **MerchantStoreGUI.yml**
+  - *GUI settings of command "/store gui"*
+* **MerchantStoreListGUI.yml**
+  - *GUI settings of command "/store list [page] GUI"*
+* **SearchGUI.yml**
+  - *GUI settings of command "/market search"*
+* **SellInventoryGUI.yml**
+  - *GUI settings of command "/market sellinventory"*
+* **TransactionGUI.yml**
+  - *GUI settings of command "/transaction gui"*
+## Permissions
+* **CommandPermissions.yml**
+  - *Permission settings of commands*
+* **MerchandisePermissions.yml**
+  - *Permission settings of merchandise edit*
+* **ProfilePermissions.yml**
+  - *Permission settings of profile edit*
 ## MessageConfigs
 * **Messages.yml**
   - *All text format, command messages are here*
@@ -55,26 +85,3 @@
     - *JSON components of ommand "/gmp transaction"*
   * **Custom.yml**
     - *Another special functions' JSON components*
-## GUISettings
-* **BuyInventoryGUI.yml**
-  - *GUI settings of command "/market buyinventory"*
-* **CategoryGUI.yml**
-  - *GUI settings of command "/category gui"*
-* **GlobalMarketGUI.yml**
-  - *GUI settings of command "/market gui"*
-* **MailboxGUI.yml**
-  - *GUI settings of command "/mailbox gui"*
-* **MerchandiseGUI.yml**
-  - *GUI settings of command "/merchandise gui"*
-* **MerchantProfileGUI.yml**
-  - *GUI settings of command "/profile gui"*
-* **MerchantStoreGUI.yml**
-  - *GUI settings of command "/store gui"*
-* **MerchantStoreListGUI.yml**
-  - *GUI settings of command "/store list [page] GUI"*
-* **SearchGUI.yml**
-  - *GUI settings of command "/market search"*
-* **SellInventoryGUI.yml**
-  - *GUI settings of command "/market sellinventory"*
-* **TransactionGUI.yml**
-  - *GUI settings of command "/transaction gui"*
