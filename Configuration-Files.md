@@ -1,4 +1,4 @@
-## Main configuration files
+# Main configuration files
 * **Config.yml**
   - *Plugin's core configuration file*
 * **GlobalMarket.yml**
