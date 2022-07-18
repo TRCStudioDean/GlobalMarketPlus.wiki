@@ -628,7 +628,7 @@ Titles:
 ### ActionBars
 - **Setting:** `ActionBars: [actionbars]`
 - **Format:** `'[Text]': [Delay]`
-- **Example:**:
+- **Example:**
 ```
 ActionBars:
 - '&a&lThis is actionbar 1': 0.4
