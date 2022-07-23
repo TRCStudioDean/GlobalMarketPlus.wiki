@@ -35,7 +35,7 @@ English: #The language it belongs to, it needs to be consistent with the "Langua
 - [*Buttons Movable*](https://github.com/TRCStudioDean/GlobalMarketPlus/wiki/GUI-Settings#buttons-movable)
 - [*Special Effects*](https://github.com/TRCStudioDean/GlobalMarketPlus/wiki/GUI-Settings#special-effects)
 
---
+---
 
 ### View Permission
 - Set the permissions required to open this GUI
@@ -383,7 +383,7 @@ English:
 
 ### Custom Model Data
 - This option is only valid for 1.14+
-- **Setting:** `CustomModelData: [Value]`
+- **Setting:** `Custom-Model-Data: [Value]`
 - **Example:**
 ```
 English:
@@ -391,7 +391,7 @@ English:
     Custom-Buttons:
 	'New Button':
 	    ...
-	    CustomModelData: 100
+	    Custom-Model-Data: 100
 	    ...
     ...	
 ```
