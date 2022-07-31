@@ -1,7 +1,5 @@
 **Here is about the placeholder/variable usage and related rules that come with this plugin**
 
----
-
 # Specification
 - **Common Placeholders**: `{[content]}`
 This type of placeholder comes with the plugin, it can only be used in the special language settings of this plugin.
@@ -13,8 +11,6 @@ This type of placeholder is not mainly used to replace the filled text informati
 ---
 
 # List
-
----
 
 ### Merchant Placeholders
 **Scope of use**
