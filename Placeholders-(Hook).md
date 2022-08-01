@@ -13,8 +13,8 @@
 ---
 
 # Placeholders
-- [**Global Placeholders**](https://github.com/TRCStudioDean/GlobalMarketPlus/wiki/placeholders(hook)#global-placeholders)
-- [**Player Placeholders**](https://github.com/TRCStudioDean/GlobalMarketPlus/wiki/placeholders(hook)#global-placeholders)
+- [**Global Placeholders**](https://github.com/TRCStudioDean/GlobalMarketPlus/wiki/Placeholders-(Hook)#global-placeholders)
+- [**Player Placeholders**](https://github.com/TRCStudioDean/GlobalMarketPlus/wiki/Placeholders-(Hook)#global-placeholders)
 
 ---
 ## Global Placeholders
