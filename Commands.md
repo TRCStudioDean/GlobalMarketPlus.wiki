@@ -2,7 +2,7 @@
 
 # Compass
 - [**/gmp market** | Global Market commands.](https://github.com/TRCStudioDean/GlobalMarketPlus/wiki/Commands#usage-market)
-- [**/gmp auction** | Global Market commands.](https://github.com/TRCStudioDean/GlobalMarketPlus/wiki/Commands#usage-auction)
+- [**/gmp auction** | Auction commands.](https://github.com/TRCStudioDean/GlobalMarketPlus/wiki/Commands#usage-auction)
 - [**/gmp money** | Money management commands.](https://github.com/TRCStudioDean/GlobalMarketPlus/wiki/Commands#usage-gmp-money)
 - [**/gmp merchandise** | Merchandises management commands.](https://github.com/TRCStudioDean/GlobalMarketPlus/wiki/Commands#usage-merchandise)
 - [**/gmp transaction** | Transaction commands.](https://github.com/TRCStudioDean/GlobalMarketPlus/wiki/Commands#usage-transaction)
