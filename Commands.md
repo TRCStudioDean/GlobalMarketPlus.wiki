@@ -2,6 +2,7 @@
 
 # Compass
 - [**/gmp market** | Global Market commands.](https://github.com/TRCStudioDean/GlobalMarketPlus/wiki/Commands#usage-market)
+- [**/gmp auction** | Global Market commands.](https://github.com/TRCStudioDean/GlobalMarketPlus/wiki/Commands#usage-auction)
 - [**/gmp money** | Money management commands.](https://github.com/TRCStudioDean/GlobalMarketPlus/wiki/Commands#usage-gmp-money)
 - [**/gmp merchandise** | Merchandises management commands.](https://github.com/TRCStudioDean/GlobalMarketPlus/wiki/Commands#usage-merchandise)
 - [**/gmp transaction** | Transaction commands.](https://github.com/TRCStudioDean/GlobalMarketPlus/wiki/Commands#usage-transaction)
@@ -23,6 +24,14 @@
 - search [Parameters] | Search merchandises
 - sellInventory [Price] | Open sell inventory (Sell items in bulk)
 - buyInventory [Deposit] | Open buy inventory (Purchase items in bulk)
+
+### Usage: /auction
+- help | Commands help.
+- start [Price] [Amount] | Start a new auction.
+- bid [UID] [Bidding Price] | Bid on an item.
+- gui [UID] | Open auction GUI.
+- overtime [UID] [Time] | Add time to an auction.
+- confirm [UID] | Hammer/Confirm an auction.
 
 ### Usage: /money 
 - help | Commands help
