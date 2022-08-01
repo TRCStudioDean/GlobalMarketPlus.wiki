@@ -14,7 +14,7 @@
 
 # Placeholders
 - [**Global Placeholders**](https://github.com/TRCStudioDean/GlobalMarketPlus/wiki/Placeholders-(Hook)#global-placeholders)
-- [**Player Placeholders**](https://github.com/TRCStudioDean/GlobalMarketPlus/wiki/Placeholders-(Hook)#global-placeholders)
+- [**Player Placeholders**](https://github.com/TRCStudioDean/GlobalMarketPlus/wiki/Placeholders-(Hook)#player-placeholders)
 
 ---
 ## Global Placeholders
