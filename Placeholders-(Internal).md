@@ -28,7 +28,7 @@ This type of placeholder is not mainly used to replace the filled text informati
 - Mails: `{mails}`
 - Merchandises: `{merchandises}`
 - Store name: `{storeName}`
-- Store description: `{storeDescription}`
+- Store description (which line): `{storeDescription_[line]}`
 - Merchandise sort: `{merchandiseSort}`
 - Merchandise sort's description: `{merchandiseSortDescription}`
 - Mail sort: `{itemMailSort}`
@@ -56,7 +56,7 @@ This type of placeholder is not mainly used to replace the filled text informati
 - Mails: `{target_mails}`
 - Merchandises: `{target_merchandises}`
 - Store name: `{target_storeName}`
-- Store description: `{target_storeDescription}`
+- Store description (which line): `{target_storeDescription_[line]}`
 - Merchandise sort: `{target_merchandiseSort}`
 - Merchandise sort's description: `{target_merchandiseSortDescription}`
 - Mail sort: `{target_itemMailSort}`
