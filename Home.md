@@ -69,6 +69,7 @@ and more...
 ### Commands
 - **/gmp help** | View plugin help
 - **/gmp market** | Global Market commands.
+- **/gmp auction** | Auction commands.
 - **/gmp money** | Money management commands.
 - **/gmp merchandise** | Merchandises management commands.
 - **/gmp transaction** | Transaction commands.
