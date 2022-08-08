@@ -17,6 +17,8 @@
   - *Stores a list of item blacklists*
 * **SerializedItems.yml**
   - *Stores a list of serialized items*
+* **SignStore.yml**
+  - *Sign store settings*
 
 ---
 # Folders
