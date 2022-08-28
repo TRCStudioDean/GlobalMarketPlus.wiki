@@ -4,7 +4,6 @@ It can be used to trade items of various transaction types, and trade merchandis
 It is a highly customizable plugin. Almost all functions have corresponding commands.
 Management system and security system, data processing system, detailed configuration file annotations and wiki, ensure the operation of the plugin.
 This is a **premium** plugin, you need to purchase to be able to download: https://www.spigotmc.org/resources/103648/
-![](https://www.spigotmc.org/attachments/logo3-png.716426/)
 
 ---
 
