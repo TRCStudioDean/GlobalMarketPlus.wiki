@@ -6,7 +6,7 @@
 - [**Vault or other economic system settings**](https://github.com/TRCStudioDean/GlobalMarketPlus/wiki/Helper#vault-or-other-economic-system-settings)
 - [**Migrate database from other plugins**](https://github.com/TRCStudioDean/GlobalMarketPlus/wiki/Helper#Migrate-database-from-other-plugins)
 - [**About sell, buy, bid's problems**](https://github.com/TRCStudioDean/GlobalMarketPlus/wiki/Helper#About-sell-buy-bids-problems)
-- [**MySQL and multi-server data synchronization**](https://github.com/TRCStudioDean/GlobalMarketPlus/wiki/Helper#MySQL-and-multi-server-data synchronization)
+- [**MySQL and multi-server data synchronization**](https://github.com/TRCStudioDean/GlobalMarketPlus/wiki/Helper#MySQL-and-multi-server-data-synchronization)
 
 ---
 
