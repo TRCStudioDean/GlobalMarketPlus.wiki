@@ -39,8 +39,8 @@
 - info [Player] | View a player's balance
 - pay [Player] [Amount] | Pay a certain amount to a player
 - set [Player] [Amount] | Set a player's balance
-- give [Player] [Amount] | Take a certain balance from a player
-- take [Player] [Amount] | Give a certain balance to a player
+- take [Player] [Amount] | Take a certain balance from a player
+- give [Player] [Amount] | Give a certain balance to a player
 - currency [Currency] [Player] | Set up a personal currency system
 
 ### Usage: /merchandise 
