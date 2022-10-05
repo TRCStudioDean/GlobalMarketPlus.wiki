@@ -34,6 +34,7 @@ English: #The language it belongs to, it needs to be consistent with the "Langua
 - [*Menu Back*](https://github.com/TRCStudioDean/GlobalMarketPlus/wiki/GUI-Settings#menu-back)
 - [*Buttons Movable*](https://github.com/TRCStudioDean/GlobalMarketPlus/wiki/GUI-Settings#buttons-movable)
 - [*Special Effects*](https://github.com/TRCStudioDean/GlobalMarketPlus/wiki/GUI-Settings#special-effects)
+- [*Open with Asynchronous*](https://github.com/TRCStudioDean/GlobalMarketPlus/wiki/GUI-Settings#Open-With-Asynchronous)
 
 ---
 
@@ -169,6 +170,18 @@ English:
 		    Sound: UI_TOAST_CHALLENGE_COMPLETE
 		    Pitch: 1
 		    Volume: 1
+    ...	
+```
+
+### Open with Asynchronous
+- Whether the task of opening the GUI is set to asynchronous task
+- This function is used to support opening the GUI asynchronously to prevent the server from crashing due to the loading of special items.(Enabled by default in versions below 1.12.2)
+- **Option:** `Open-With-Asynchronous: [true/false]`
+- **Example:**
+```
+English:
+    ...
+    Open-With-Asynchronous: true
     ...	
 ```
 
