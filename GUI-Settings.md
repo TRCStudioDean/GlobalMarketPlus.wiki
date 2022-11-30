@@ -35,6 +35,7 @@ English: #The language it belongs to, it needs to be consistent with the "Langua
 - [*Buttons Movable*](https://github.com/TRCStudioDean/GlobalMarketPlus/wiki/GUI-Settings#buttons-movable)
 - [*Special Effects*](https://github.com/TRCStudioDean/GlobalMarketPlus/wiki/GUI-Settings#special-effects)
 - [*Open with Asynchronous*](https://github.com/TRCStudioDean/GlobalMarketPlus/wiki/GUI-Settings#Open-With-Asynchronous)
+- [*Cooldown of Button Click*](https://github.com/TRCStudioDean/GlobalMarketPlus/wiki/GUI-Settings#Cooldown-of-button-click)
 
 ---
 
@@ -185,6 +186,18 @@ English:
     ...	
 ```
 
+### Cooldown of button click
+- Whether have cooldown of button click (Global setting)
+- This function is used to enable cooldown of **all** buttons to avoid the lags of highly clicked.
+- **Option:** `Cooldown-Of-Button-Click: [second]`
+- **Example:**
+```
+English:
+    ...
+    Cooldown-Of-Button-Click: 1.0
+    ...	
+```
+
 ---
 # Button Settings
 *This setting applies to GUI special effects, button click events*
@@ -205,6 +218,7 @@ English:
 - [*Close GUI*](https://github.com/TRCStudioDean/GlobalMarketPlus/wiki/GUI-Settings#Close-GUI)
 - [*Refresh GUI*](https://github.com/TRCStudioDean/GlobalMarketPlus/wiki/GUI-Settings#Refresh-GUI)
 - [*Button Movable*](https://github.com/TRCStudioDean/GlobalMarketPlus/wiki/GUI-Settings#Button-Movable)
+- [*Cooldown of Button Click*](https://github.com/TRCStudioDean/GlobalMarketPlus/wiki/GUI-Settings#Cooldown-of-button-click-1)
 - [*Special Effects (Default Key)*](https://github.com/TRCStudioDean/GlobalMarketPlus/wiki/GUI-Settings#Special-Effects-Default-Key)
 - [*Special Effects (Special Key)*](https://github.com/TRCStudioDean/GlobalMarketPlus/wiki/GUI-Settings#Special-Effects-Special-Key)
 
@@ -237,6 +251,22 @@ English:
 	'New Button':
 	    ...
 	    Auto-Refresh: true
+	    ...
+    ...	
+```
+
+### Cooldown of button click
+- Whether have cooldown of button click
+- This function is used to enable cooldown of this button to avoid the lags of highly clicked.
+- **Option:** `Cooldown-Of-Button-Click: [second]`
+- **Example:**
+```
+English:
+    ...
+    Custom-Buttons:
+	'New Button':
+	    ...
+	    Cooldown-Of-Button-Click: 1
 	    ...
     ...	
 ```
