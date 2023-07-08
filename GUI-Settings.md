@@ -34,6 +34,7 @@ English: #The language it belongs to, it needs to be consistent with the "Langua
 - [*Menu Back*](https://github.com/TRCStudioDean/GlobalMarketPlus/wiki/GUI-Settings#menu-back)
 - [*Buttons Movable*](https://github.com/TRCStudioDean/GlobalMarketPlus/wiki/GUI-Settings#buttons-movable)
 - [*Special Effects*](https://github.com/TRCStudioDean/GlobalMarketPlus/wiki/GUI-Settings#special-effects)
+- [*Buttons Label*](https://github.com/TRCStudioDean/GlobalMarketPlus/wiki/GUI-Settings#Buttons-Label)
 - [*Open with Asynchronous*](https://github.com/TRCStudioDean/GlobalMarketPlus/wiki/GUI-Settings#Open-With-Asynchronous)
 - [*Cooldown of Button Click*](https://github.com/TRCStudioDean/GlobalMarketPlus/wiki/GUI-Settings#Cooldown-of-button-click)
 
@@ -171,6 +172,18 @@ English:
 		    Sound: UI_TOAST_CHALLENGE_COMPLETE
 		    Pitch: 1
 		    Volume: 1
+    ...	
+```
+
+### Buttons Label
+- This feature will add identification codes to each button in the GUI on Lore,
+- which can prevent players from removing buttons from the GUI into inventory under the influence of special environments or MODs.
+- **Option:** `Button-Label: [true/false]`
+- **Example:**
+```
+English:
+    ...
+    Button-Label: true
     ...	
 ```
 
