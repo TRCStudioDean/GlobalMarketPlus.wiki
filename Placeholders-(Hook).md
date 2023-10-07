@@ -25,6 +25,10 @@
 - Return number of merchandises of player: `%gmpapi_total_[Player]%`
 - Return meta data of player profile (JSON): `%gmpapi_merchant_jsondata_[Player]%`
 - Return meta data of player mailbox (JSON): `%gmpapi_mailbox_jsondata_[Player]%`
+- Returns the value of the specified path in a configuration file: %gmpapi_configuration_[File path]_[Option Path]%
+  - Usage example: (This function only supports returning parameters from fixed configuration files, does not support customized files such as JSON components, custom GUI configuration files, etc.)
+  - %gmpapi_configuration_Config.yml_Prefix% -> "&c&lGlobal&4&lMarket&6&lPlus &f&l>>> "
+  - %gmpapi_configuration_MessageConfigs/Items.yml_English.DIAMOND_SWORD% -> "Diamond Sword"
 
 ### Merchandise placeholders
 Format: `%gmpapi_globalmarket_[Content]%`
@@ -39,6 +43,8 @@ Format: `%gmpapi_globalmarket_[Content]%`
 - Return merchandise currency unit: `%gmpapi_globalmarket_merchandise_[UID]_currency%`
 - Return merchandise item amount: `%gmpapi_globalmarket_merchandise_[UID]_amount%`
 - Return merchandise type: `%gmpapi_globalmarket_merchandise_[UID]_type%`
+- Return merchandise item ID: `%gmpapi_globalmarket_merchandise_[UID]_item%`
+- Return merchandise item display name: `%gmpapi_globalmarket_merchandise_[UID]_item_name%`
 - Return merchandise upload time: `%gmpapi_globalmarket_merchandise_[UID]_upload_time%`
 - Return merchandise expire time: `%gmpapi_globalmarket_merchandise_[UID]_expire_time%`
 - Return merchandise time left: `%gmpapi_globalmarket_merchandise_[UID]_expire_time_left%`
@@ -54,6 +60,8 @@ Format: `%gmpapi_globalmarket_[Content]%`
 - Return auction currency unit: `%gmpapi_globalmarket_auction_[UID]_currency%`
 - Return auction item amount: `%gmpapi_globalmarket_auction_[UID]_amount%`
 - Return auction type: `%gmpapi_globalmarket_auction_[UID]_type%`
+- Return auction item ID: `%gmpapi_globalmarket_auction_[UID]_item%`
+- Return auction item display name: `%gmpapi_globalmarket_auction_[UID]_item_name%`
 - Return auction upload time: `%gmpapi_globalmarket_auction_[UID]_upload_time%`
 - Return auction confirm/hammer time: `%gmpapi_globalmarket_auction_[UID]_expire_time%`
 - Return auction time left: `%gmpapi_globalmarket_auction_[UID]_expire_time_left%`
@@ -91,6 +99,8 @@ Since the UID is a random UID, considering the practicality, the original search
   - Return auction currency unit: `%gmpapi_auction_[Sequence]_currency%`
   - Return auction amount: `%gmpapi_auction_[Sequence]_amount%`
   - Return auction type: `%gmpapi_auction_[Sequence]_type%`
+  - Return auction item ID: `%gmpapi_auction_[Sequence]_item%`
+  - Return auction item display name: `%gmpapi_auction_[Sequence]_item_name%`
   - Return auction upload time: `%gmpapi_auction_[Sequence]_upload_time%`
   - Return auction confirm/hammer time: `%gmpapi_auction_[Sequence]_expire_time%`
   - Return auction time left: `%gmpapi_auction_[Sequence]_expire_time_left%`
@@ -101,6 +111,8 @@ Since the UID is a random UID, considering the practicality, the original search
   - Return mail UID: `%gmpapi_mailbox_[Sequence]_uid%`
   - Return mail amount: `%gmpapi_mailbox_[Sequence]_amount%`
   - Return mail sender: `%gmpapi_mailbox_[Sequence]_sender%`
+  - Return mail item ID: `%gmpapi_mailbox_[Sequence]_item%`
+  - Return mail item display name: `%gmpapi_mailbox_[Sequence]_item_name%`
   - Return mail sending time: `%gmpapi_mailbox_[Sequence]_sending_time%`
   - Return mail expire time: `%gmpapi_mailbox_[Sequence]_expire_time%`
   - Return mail time left: `%gmpapi_mailbox_[Sequence]_expire_time_left%`
