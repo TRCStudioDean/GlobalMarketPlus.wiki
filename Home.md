@@ -29,6 +29,7 @@ and more...
   - Support merchandises reprice (need to pay tax again)
   - Category modules (Category by item parameters)
   - Item blacklist (Prohibit specific items)
+  - Shulker boxes view (Merchandise)
   - Support price limit (Item prices must be within a certain range to allow uploading)
   - Support merchandises/mails sort (according to upload time, according to expire time, etc)
 - **Player profiles & stores**
