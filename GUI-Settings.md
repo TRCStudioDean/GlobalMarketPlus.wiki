@@ -587,6 +587,7 @@ English:
 - For the settings of special effects, please refer to: [*Here*](https://github.com/TRCStudioDean/GlobalMarketPlus/wiki/GUI-Settings#%E7%89%B9%E6%AE%8A%E6%95%88%E6%9E%9C%E7%9A%84%E8%AE%BE%E7%BD%AE)
 - About click type: [*Here*](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/inventory/ClickType.html)
 - **Setting:** `Special-Click-Events: [Keys]`
+- *Tips: If using `NUMBER_ KEY` as the key position, please add the corresponding number for the key position later, for example: `NUMBER_ KEY_ 5` means using the button with the number 5 to click on the button.*
 - **Example:**
 ```
 English:
