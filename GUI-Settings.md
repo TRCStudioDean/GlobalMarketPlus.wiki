@@ -4,9 +4,9 @@ This applies to all feature-equipped special GUIs, as well as custom GUIs.
 Custom GUI command: "/gmp gui help".
 
 # Compass
-- [*Create GUI*](/GUI-Settings#create-gui)
-- [*Basic Settings*](/GUI-Settings#basic-settings)
-- [*Button Settings*](/GUI-Settings#button-settings)
+- [*Create GUI*](https://github.com/TRCStudioDean/GlobalMarketPlus/wiki/GUI-Settings#create-gui)
+- [*Basic Settings*](https://github.com/TRCStudioDean/GlobalMarketPlus/wiki/GUI-Settings#basic-settings)
+- [*Button Settings*](https://github.com/TRCStudioDean/GlobalMarketPlus/wiki/GUI-Settings#button-settings)
 
 # Create GUI
 *Here is a tutorial on how to create a custom GUI*
