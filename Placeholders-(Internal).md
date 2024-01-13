@@ -25,7 +25,7 @@ This type of placeholder is not mainly used to replace the filled text informati
 - Currency: `{currency}`
 - Category: `{category}`
 - Balance: `{balance}`
-- Balance (After decimal point processing): `{displayBalance}`
+- Balance (Display): `{displayBalance}`
 - Mails: `{mails}`
 - Merchandises: `{merchandises}`
 - Store name: `{storeName}`
@@ -54,7 +54,7 @@ This type of placeholder is not mainly used to replace the filled text informati
 - Currency: `{target_currency}`
 - Category: `{target_category}`
 - Balance: `{target_balance}`
-- Balance (After decimal point processing): `{target_displayBalance}`
+- Balance (Display): `{target_displayBalance}`
 - Mails: `{target_mails}`
 - Merchandises: `{target_merchandises}`
 - Store name: `{target_storeName}`
@@ -85,7 +85,9 @@ This type of placeholder is not mainly used to replace the filled text informati
 - Merchandise UID: `{uid}`
 - Merchandise amount: `{amount}`
 - Merchandise price: `{price}`
+- Merchandise price (Display): `{displayPrice}`
 - Retail price: `{retailPrice}`
+- Retail price (Display): `{displayRetailPrice}`
 - Merchandise deposit: `{deposit}`
 - Currency unit: `{currency}`
 - Upload time: `{uploadTime}`
@@ -107,6 +109,8 @@ This type of placeholder is not mainly used to replace the filled text informati
 - Top bidder: `{topBidder}`
 - Bidding price: `{biddingPrice}`
 - Starting price: `{price}`
+- Bidding price (Display): `{displayBiddingPrice}`
+- Starting price (Display): `{displayPrice}`
 - Currency unit: `{currency}`
 - Upload time: `{uploadTime}`
 - Confirm/Expire time: `{expireTime}`
