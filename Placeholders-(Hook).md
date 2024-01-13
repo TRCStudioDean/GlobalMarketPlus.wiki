@@ -40,6 +40,8 @@ Format: `%gmpapi_globalmarket_[Content]%`
 - Return merchandise owner UUID: `%gmpapi_globalmarket_merchandise_[UID]_owner_uuid%`
 - Return merchandise price: `%gmpapi_globalmarket_merchandise_[UID]_price%`
 - Return merchandise retail price: `%gmpapi_globalmarket_merchandise_[UID]_retail_price%`
+- Return merchandise price (Display): `%gmpapi_globalmarket_merchandise_[UID]_display_price%`
+- Return merchandise retail price (Display): `%gmpapi_globalmarket_merchandise_[UID]_display_retail_price%`
 - Return merchandise currency unit: `%gmpapi_globalmarket_merchandise_[UID]_currency%`
 - Return merchandise item amount: `%gmpapi_globalmarket_merchandise_[UID]_amount%`
 - Return merchandise type: `%gmpapi_globalmarket_merchandise_[UID]_type%`
@@ -56,6 +58,8 @@ Format: `%gmpapi_globalmarket_[Content]%`
 - Return auction owner UUID: `%gmpapi_globalmarket_auction_[UID]_owner_uuid%`
 - Return auction starting price: `%gmpapi_globalmarket_auction_[UID]_price%`
 - Return auction bidding price: `%gmpapi_globalmarket_auction_[UID]_bidding_price%`
+- Return auction starting price (Display): `%gmpapi_globalmarket_auction_[UID]_display_price%`
+- Return auction bidding price (Display): `%gmpapi_globalmarket_auction_[UID]_display_bidding_price%`
 - Return auction top bidder: `%gmpapi_globalmarket_auction_[UID]_top_bidder%`
 - Return auction currency unit: `%gmpapi_globalmarket_auction_[UID]_currency%`
 - Return auction item amount: `%gmpapi_globalmarket_auction_[UID]_amount%`
@@ -79,6 +83,8 @@ Since the UID is a random UID, considering the practicality, the original search
   - Return merchandise owner UUID: `%gmpapi_merchandise_[Sequence]_owner_uuid%`
   - Return merchandise price: `%gmpapi_merchandise_[Sequence]_price%`
   - Return merchandise retail price: `%gmpapi_merchandise_[Sequence]_retail_price%`
+  - Return merchandise price (Display): `%gmpapi_merchandise_[Sequence]_display_price%`
+  - Return merchandise retail price (Display): `%gmpapi_merchandise_[Sequence]_display_retail_price%`
   - Return merchandise currency unit: `%gmpapi_merchandise_[Sequence]_currency%`
   - Return merchandise item amount: `%gmpapi_merchandise_[Sequence]_amount%`
   - Return merchandise type: `%gmpapi_merchandise_[Sequence]_type%`
@@ -95,6 +101,8 @@ Since the UID is a random UID, considering the practicality, the original search
   - Return auction owner UUID: `%gmpapi_auction_[Sequence]_owner_uuid%`
   - Return auction starting price: `%gmpapi_auction_[Sequence]_price%`
   - Return auction bidding price: `%gmpapi_auction_[Sequence]_bidding_price%`
+  - Return auction starting price (Display): `%gmpapi_auction_[Sequence]_display_price%`
+  - Return auction bidding price (Display): `%gmpapi_auction_[Sequence]_display_bidding_price%`
   - Return auction top bidder: `%gmpapi_auction_[Sequence]_top_bidder%`
   - Return auction currency unit: `%gmpapi_auction_[Sequence]_currency%`
   - Return auction amount: `%gmpapi_auction_[Sequence]_amount%`
@@ -122,7 +130,7 @@ Since the UID is a random UID, considering the practicality, the original search
   - Return player's UUID: `%gmpapi_merchant_uuid%`
   - Return player's name: `%gmpapi_merchant_player%`
   - Return player's balance: `%gmpapi_merchant_balance%`
-  - Return player's balance (decimal point correction): `%gmpapi_merchant_balance_fixed%`
+  - Return player's balance (Display): `%gmpapi_merchant_balance_fixed%`
   - Return player's group: `%gmpapi_merchant_group%`
   - Return player's mails: `%gmpapi_merchant_mails%`
   - Return player's merchandises: `%gmpapi_merchant_merchandises%`
