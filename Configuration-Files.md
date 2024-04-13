@@ -6,6 +6,7 @@ NOTE: The file suffix (such as V1, V2, etc.) represents the following versions:
 If no V4, that means 1.7.x - 1.8.x.
 
 # Main configuration files
+*These files may not be the latest, please refer to the ones included in the latest version of the plugin for accuracy.*
 * [**Config.yml**](https://github.com/TRCStudioDean/GlobalMarketPlus/tree/main/Configuration%20Files%20(English)/Config.yml)
   - *Plugin's core configuration file*
 * [**GlobalMarket.yml**](https://github.com/TRCStudioDean/GlobalMarketPlus/tree/main/Configuration%20Files%20(English)/GlobalMarket.yml)
@@ -31,6 +32,7 @@ If no V4, that means 1.7.x - 1.8.x.
 # Folders
 
 ## GUISettings
+*These files may not be the latest, please refer to the ones included in the latest version of the plugin for accuracy.*
 * [**BuyInventoryGUI.yml**](https://github.com/TRCStudioDean/GlobalMarketPlus/tree/main/Configuration%20Files%20(English)/GUISettings/BuyInventoryGUI_V1.yml)
   - *GUI settings of command "/market buyinventory"*
 * [**CategoryGUI.yml**](https://github.com/TRCStudioDean/GlobalMarketPlus/tree/main/Configuration%20Files%20(English)/GUISettings/CategoryGUI_V1.yml)
@@ -54,6 +56,7 @@ If no V4, that means 1.7.x - 1.8.x.
 * [**TransactionGUI.yml**](https://github.com/TRCStudioDean/GlobalMarketPlus/tree/main/Configuration%20Files%20(English)/GUISettings/TransactionGUI_V1.yml)
   - *GUI settings of command "/transaction gui"*
 ## Permissions
+*These files may not be the latest, please refer to the ones included in the latest version of the plugin for accuracy.*
 * [**CommandPermissions.yml**](https://github.com/TRCStudioDean/GlobalMarketPlus/tree/main/Configuration%20Files%20(English)/Permissions/CommandPermissions.yml)
   - *Permission settings of commands*
 * [**MerchandisePermissions.yml**](https://github.com/TRCStudioDean/GlobalMarketPlus/tree/main/Configuration%20Files%20(English)/Permissions/MerchandisePermissions.yml)
@@ -63,6 +66,7 @@ If no V4, that means 1.7.x - 1.8.x.
 * [**OthersPermissions.yml**](https://github.com/TRCStudioDean/GlobalMarketPlus/tree/main/Configuration%20Files%20(English)/Permissions/OthersPermissions.yml)
   - *Permission settings of other things*
 ## MessageConfigs
+*These files may not be the latest, please refer to the ones included in the latest version of the plugin for accuracy.*
 * [**Messages.yml**](https://github.com/TRCStudioDean/GlobalMarketPlus/tree/main/Configuration%20Files%20(English)/MessageConfigs/Messages.yml)
   - *All text format, command messages are here*
 * **Items.yml**
