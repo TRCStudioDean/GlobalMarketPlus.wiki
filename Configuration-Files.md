@@ -12,11 +12,11 @@ If no V4, that means 1.7.x - 1.8.x.
   - *Global market settings*
 * [**Mailbox.yml**](https://github.com/TRCStudioDean/GlobalMarketPlus/tree/main/Configuration%20Files%20(English)/Mailbox.yml)
   - *Mailbox parameter settings*
-* [**Merchant.yml**](https://github.com/TRCStudioDean/GlobalMarketPlus/tree/main/Configuration%20Files%20(English)/Merchant.yml)
+* [**Merchant.yml**](https://github.com/TRCStudioDean/GlobalMarketPlus/tree/main/Configuration%20Files%20(English)/Merchant_V1.yml)
   - *Player profile settings*
 * [**Groups.yml**](https://github.com/TRCStudioDean/GlobalMarketPlus/tree/main/Configuration%20Files%20(English)/Groups.yml)
   - *User groups settings*
-* [**Categories.yml**](https://github.com/TRCStudioDean/GlobalMarketPlus/tree/main/Configuration%20Files%20(English)/Categories.yml)
+* [**Categories.yml**](https://github.com/TRCStudioDean/GlobalMarketPlus/tree/main/Configuration%20Files%20(English)/Categories_V1.yml)
   - *Categories settings*
 * [**Alias.yml**](https://github.com/TRCStudioDean/GlobalMarketPlus/tree/main/Configuration%20Files%20(English)/Alias.yml)
   - *Command alias settings*
@@ -31,27 +31,27 @@ If no V4, that means 1.7.x - 1.8.x.
 # Folders
 
 ## GUISettings
-* [**BuyInventoryGUI.yml**](https://github.com/TRCStudioDean/GlobalMarketPlus/tree/main/Configuration%20Files%20(English)/GUISettings/BuyInventoryGUI.yml)
+* [**BuyInventoryGUI.yml**](https://github.com/TRCStudioDean/GlobalMarketPlus/tree/main/Configuration%20Files%20(English)/GUISettings/BuyInventoryGUI_V1.yml)
   - *GUI settings of command "/market buyinventory"*
-* [**CategoryGUI.yml**](https://github.com/TRCStudioDean/GlobalMarketPlus/tree/main/Configuration%20Files%20(English)/GUISettings/CategoryGUI.yml)
+* [**CategoryGUI.yml**](https://github.com/TRCStudioDean/GlobalMarketPlus/tree/main/Configuration%20Files%20(English)/GUISettings/CategoryGUI_V1.yml)
   - *GUI settings of command "/category gui"*
-* [**GlobalMarketGUI.yml**](https://github.com/TRCStudioDean/GlobalMarketPlus/tree/main/Configuration%20Files%20(English)/GUISettings/GlobalMarketGUI.yml)
+* [**GlobalMarketGUI.yml**](https://github.com/TRCStudioDean/GlobalMarketPlus/tree/main/Configuration%20Files%20(English)/GUISettings/GlobalMarketGUI_V1.yml)
   - *GUI settings of command "/market gui"*
-* [**MailboxGUI.yml**](https://github.com/TRCStudioDean/GlobalMarketPlus/tree/main/Configuration%20Files%20(English)/GUISettings/MailboxGUI.yml)
+* [**MailboxGUI.yml**](https://github.com/TRCStudioDean/GlobalMarketPlus/tree/main/Configuration%20Files%20(English)/GUISettings/MailboxGUI_V1.yml)
   - *GUI settings of command "/mailbox gui"*
-* [**MerchandiseGUI.yml**](https://github.com/TRCStudioDean/GlobalMarketPlus/tree/main/Configuration%20Files%20(English)/GUISettings/MerchandiseGUI.yml)
+* [**MerchandiseGUI.yml**](https://github.com/TRCStudioDean/GlobalMarketPlus/tree/main/Configuration%20Files%20(English)/GUISettings/MerchandiseGUI_V1.yml)
   - *GUI settings of command "/merchandise gui"*
-* [**MerchantProfileGUI.yml**](https://github.com/TRCStudioDean/GlobalMarketPlus/tree/main/Configuration%20Files%20(English)/GUISettings/MerchantProfileGUI.yml)
+* [**MerchantProfileGUI.yml**](https://github.com/TRCStudioDean/GlobalMarketPlus/tree/main/Configuration%20Files%20(English)/GUISettings/MerchantProfileGUI_V1.yml)
   - *GUI settings of command "/profile gui"*
-* [**MerchantStoreGUI.yml**](https://github.com/TRCStudioDean/GlobalMarketPlus/tree/main/Configuration%20Files%20(English)/GUISettings/MerchantStoreGUI.yml)
+* [**MerchantStoreGUI.yml**](https://github.com/TRCStudioDean/GlobalMarketPlus/tree/main/Configuration%20Files%20(English)/GUISettings/MerchantStoreGUI_V1.yml)
   - *GUI settings of command "/store gui"*
-* [**MerchantStoreListGUI.yml**](https://github.com/TRCStudioDean/GlobalMarketPlus/tree/main/Configuration%20Files%20(English)/GUISettings/MerchantStoreListGUI.yml)
+* [**MerchantStoreListGUI.yml**](https://github.com/TRCStudioDean/GlobalMarketPlus/tree/main/Configuration%20Files%20(English)/GUISettings/MerchantStoreListGUI_V1.yml)
   - *GUI settings of command "/store list [page] GUI"*
-* [**SearchGUI.yml**](https://github.com/TRCStudioDean/GlobalMarketPlus/tree/main/Configuration%20Files%20(English)/GUISettings/SearchGUI.yml)
+* [**SearchGUI.yml**](https://github.com/TRCStudioDean/GlobalMarketPlus/tree/main/Configuration%20Files%20(English)/GUISettings/SearchGUI_V1.yml)
   - *GUI settings of command "/market search"*
-* [**SellInventoryGUI.yml**](https://github.com/TRCStudioDean/GlobalMarketPlus/tree/main/Configuration%20Files%20(English)/GUISettings/SellInventoryGUI.yml)
+* [**SellInventoryGUI.yml**](https://github.com/TRCStudioDean/GlobalMarketPlus/tree/main/Configuration%20Files%20(English)/GUISettings/SellInventoryGUI_V1.yml)
   - *GUI settings of command "/market sellinventory"*
-* [**TransactionGUI.yml**](https://github.com/TRCStudioDean/GlobalMarketPlus/tree/main/Configuration%20Files%20(English)/GUISettings/TransactionGUI.yml)
+* [**TransactionGUI.yml**](https://github.com/TRCStudioDean/GlobalMarketPlus/tree/main/Configuration%20Files%20(English)/GUISettings/TransactionGUI_V1.yml)
   - *GUI settings of command "/transaction gui"*
 ## Permissions
 * [**CommandPermissions.yml**](https://github.com/TRCStudioDean/GlobalMarketPlus/tree/main/Configuration%20Files%20(English)/Permissions/CommandPermissions.yml)
