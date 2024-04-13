@@ -1,64 +1,73 @@
+NOTE: The file suffix (such as V1, V2, etc.) represents the following versions:
+- V1: 1.13 - latest minecraft version.
+- V2: 1.9 - 1.12.2 minecraft version.
+- V3: 1.8 - 1.8.9 minecraft version.
+- V4: 1.7.10 minecraft version.
+If no V4, that means 1.7.x - 1.8.x.
+
 # Main configuration files
-* **Config.yml**
+* [**Config.yml**](https://github.com/TRCStudioDean/GlobalMarketPlus/tree/main/Configuration%20Files%20(English)/Config.yml)
   - *Plugin's core configuration file*
-* **GlobalMarket.yml**
+* [**GlobalMarket.yml**](https://github.com/TRCStudioDean/GlobalMarketPlus/tree/main/Configuration%20Files%20(English)/GlobalMarket.yml)
   - *Global market settings*
-* **Mailbox.yml**
+* [**Mailbox.yml**](https://github.com/TRCStudioDean/GlobalMarketPlus/tree/main/Configuration%20Files%20(English)/Mailbox.yml)
   - *Mailbox parameter settings*
-* **Merchant.yml**
+* [**Merchant.yml**](https://github.com/TRCStudioDean/GlobalMarketPlus/tree/main/Configuration%20Files%20(English)/Merchant.yml)
   - *Player profile settings*
-* **Groups.yml**
+* [**Groups.yml**](https://github.com/TRCStudioDean/GlobalMarketPlus/tree/main/Configuration%20Files%20(English)/Groups.yml)
   - *User groups settings*
-* **Categories.yml**
+* [**Categories.yml**](https://github.com/TRCStudioDean/GlobalMarketPlus/tree/main/Configuration%20Files%20(English)/Categories.yml)
   - *Categories settings*
-* **Alias.yml**
+* [**Alias.yml**](https://github.com/TRCStudioDean/GlobalMarketPlus/tree/main/Configuration%20Files%20(English)/Alias.yml)
   - *Command alias settings*
-* **ItemBlacklist.yml**
+* [**ItemBlacklist.yml**](https://github.com/TRCStudioDean/GlobalMarketPlus/tree/main/Configuration%20Files%20(English)/ItemBlacklist.yml)
   - *Stores a list of item blacklists*
-* **SerializedItems.yml**
+* [**SerializedItems.yml**](https://github.com/TRCStudioDean/GlobalMarketPlus/tree/main/Configuration%20Files%20(English)/SerializedItems.yml)
   - *Stores a list of serialized items*
-* **SignStore.yml**
-  - *Sign store settings*
+* [**SignStore.yml**](https://github.com/TRCStudioDean/GlobalMarketPlus/tree/main/Configuration%20Files%20(English)/SignStore.yml)
+  - *Sign store settings* (It is only generated after the Sign Store feature is enabled)
 
 ---
 # Folders
 
 ## GUISettings
-* **BuyInventoryGUI.yml**
+* [**BuyInventoryGUI.yml**](https://github.com/TRCStudioDean/GlobalMarketPlus/tree/main/Configuration%20Files%20(English)/GUISettings/BuyInventoryGUI.yml)
   - *GUI settings of command "/market buyinventory"*
-* **CategoryGUI.yml**
+* [**CategoryGUI.yml**](https://github.com/TRCStudioDean/GlobalMarketPlus/tree/main/Configuration%20Files%20(English)/GUISettings/CategoryGUI.yml)
   - *GUI settings of command "/category gui"*
-* **GlobalMarketGUI.yml**
+* [**GlobalMarketGUI.yml**](https://github.com/TRCStudioDean/GlobalMarketPlus/tree/main/Configuration%20Files%20(English)/GUISettings/GlobalMarketGUI.yml)
   - *GUI settings of command "/market gui"*
-* **MailboxGUI.yml**
+* [**MailboxGUI.yml**](https://github.com/TRCStudioDean/GlobalMarketPlus/tree/main/Configuration%20Files%20(English)/GUISettings/MailboxGUI.yml)
   - *GUI settings of command "/mailbox gui"*
-* **MerchandiseGUI.yml**
+* [**MerchandiseGUI.yml**](https://github.com/TRCStudioDean/GlobalMarketPlus/tree/main/Configuration%20Files%20(English)/GUISettings/MerchandiseGUI.yml)
   - *GUI settings of command "/merchandise gui"*
-* **MerchantProfileGUI.yml**
+* [**MerchantProfileGUI.yml**](https://github.com/TRCStudioDean/GlobalMarketPlus/tree/main/Configuration%20Files%20(English)/GUISettings/MerchantProfileGUI.yml)
   - *GUI settings of command "/profile gui"*
-* **MerchantStoreGUI.yml**
+* [**MerchantStoreGUI.yml**](https://github.com/TRCStudioDean/GlobalMarketPlus/tree/main/Configuration%20Files%20(English)/GUISettings/MerchantStoreGUI.yml)
   - *GUI settings of command "/store gui"*
-* **MerchantStoreListGUI.yml**
+* [**MerchantStoreListGUI.yml**](https://github.com/TRCStudioDean/GlobalMarketPlus/tree/main/Configuration%20Files%20(English)/GUISettings/MerchantStoreListGUI.yml)
   - *GUI settings of command "/store list [page] GUI"*
-* **SearchGUI.yml**
+* [**SearchGUI.yml**](https://github.com/TRCStudioDean/GlobalMarketPlus/tree/main/Configuration%20Files%20(English)/GUISettings/SearchGUI.yml)
   - *GUI settings of command "/market search"*
-* **SellInventoryGUI.yml**
+* [**SellInventoryGUI.yml**](https://github.com/TRCStudioDean/GlobalMarketPlus/tree/main/Configuration%20Files%20(English)/GUISettings/SellInventoryGUI.yml)
   - *GUI settings of command "/market sellinventory"*
-* **TransactionGUI.yml**
+* [**TransactionGUI.yml**](https://github.com/TRCStudioDean/GlobalMarketPlus/tree/main/Configuration%20Files%20(English)/GUISettings/TransactionGUI.yml)
   - *GUI settings of command "/transaction gui"*
 ## Permissions
-* **CommandPermissions.yml**
+* [**CommandPermissions.yml**](https://github.com/TRCStudioDean/GlobalMarketPlus/tree/main/Configuration%20Files%20(English)/Permissions/CommandPermissions.yml)
   - *Permission settings of commands*
-* **MerchandisePermissions.yml**
+* [**MerchandisePermissions.yml**](https://github.com/TRCStudioDean/GlobalMarketPlus/tree/main/Configuration%20Files%20(English)/Permissions/MerchandisePermissions.yml)
   - *Permission settings of merchandise edit*
-* **ProfilePermissions.yml**
+* [**ProfilePermissions.yml**](https://github.com/TRCStudioDean/GlobalMarketPlus/tree/main/Configuration%20Files%20(English)/Permissions/ProfilePermissions.yml)
   - *Permission settings of profile edit*
+* [**OthersPermissions.yml**](https://github.com/TRCStudioDean/GlobalMarketPlus/tree/main/Configuration%20Files%20(English)/Permissions/OthersPermissions.yml)
+  - *Permission settings of other things*
 ## MessageConfigs
-* **Messages.yml**
+* [**Messages.yml**](https://github.com/TRCStudioDean/GlobalMarketPlus/tree/main/Configuration%20Files%20(English)/MessageConfigs/Messages.yml)
   - *All text format, command messages are here*
 * **Items.yml**
   - *Display name of all items (different languages)*
-* ### JsonComponents (Folder)
+* ### JSONComponents (Folder)
   * **AdminCommands.yml**
     - *JSON components of ommand "/gmp admin"*
   * **CategoryCommands.yml**
