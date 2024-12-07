@@ -144,8 +144,8 @@ Since the UID is a random UID, considering the practicality, the original search
   - Return player's item mail sort's description: `%gmpapi_merchant_settings_item_mail_sort_description%`
   - Return whether to hidding merchandises: `%gmpapi_merchant_settings_hidding_merchandises%`
   - Return whether to hidding merchant name: `%gmpapi_merchant_settings_hidding_merchant_name%`
-  - Return whether to closed store: `%gmpapi_merchant_settings_hidding_store_closed%`
-  - Return whether to locked mailbox: `%gmpapi_merchant_settings_hidding_mailbox_locked%`
+  - Return whether to closed store: `%gmpapi_merchant_settings_store_closed%`
+  - Return whether to locked mailbox: `%gmpapi_merchant_settings_mailbox_locked%`
   - Return player's statistics of transactions number: `%gmpapi_merchant_statistics_transactions_number%`
   - Return player's statistics of sold number: `%gmpapi_merchant_statistics_sold_number%`
   - Return player's statistics of purchased number: `%gmpapi_merchant_statistics_purchased_items%`
