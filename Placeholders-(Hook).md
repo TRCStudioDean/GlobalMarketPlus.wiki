@@ -152,6 +152,8 @@ Since the UID is a random UID, considering the practicality, the original search
   - Return player's statistics of auction number: `%gmpapi_merchant_statistics_auction_number%`
   - Return player's statistics of earned money: `%gmpapi_merchant_statistics_earned_money%`
   - Return player's statistics of paid money: `%gmpapi_merchant_statistics_paid_money%`
+  - Return player's statistics of earned money (Specify currency): `%gmpapi_merchant_statistics_earned_money_[Currency]%`
+  - Return player's statistics of paid money (Specify currency): `%gmpapi_merchant_statistics_paid_money_[Currency]%`
   - Return meta data of player (JSON): `%gmpapi_merchant_jsondata%`
   - Return meta data of player's profile (JSON): `%gmpapi_merchant_profile_jsondata%`
   - Return meta data of player's store (JSON): `%gmpapi_merchant_store_jsondata%`
