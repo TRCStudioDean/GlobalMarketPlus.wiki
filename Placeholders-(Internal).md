@@ -40,6 +40,8 @@ This type of placeholder is not mainly used to replace the filled text informati
 - Total number of auction: `{statistics_totalAuctionNumber}`
 - Total money of earned: `{statistics_totalEarnedMoney}`
 - Total money of paid: `{statistics_totalPaidMoney}`
+- Total money of earned (Specify currency): `{statistics_totalEarnedMoney_[Currency]}`
+- Total money of paid (Specify currency): `{statistics_totalPaidMoney_[Currency]}`
 
 ### Target Merchant Placeholders
 **Scope of use**
@@ -69,6 +71,8 @@ This type of placeholder is not mainly used to replace the filled text informati
 - Total number of auction: `{target_statistics_totalAuctionNumber}`
 - Total money of earned: `{target_statistics_totalEarnedMoney}`
 - Total money of paid: `{target_statistics_totalPaidMoney}`
+- Total money of earned (Specify currency): `{target_statistics_totalEarnedMoney_[Currency]}`
+- Total money of paid (Specify currency): `{target_statistics_totalPaidMoney_[Currency]}`
 
 ### Merchandise Placeholders
 **Scope of use**
