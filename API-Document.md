@@ -407,3 +407,33 @@ Package: `studio.trc.bukkit.globalmarketplus.api`
      */
     public List<Merchandise> getMerchandises(MerchandiseType merchandiseType);
 ```
+
+## APIUtils
+**studio.trc.bukkit.globalmarketplus.api.APIUtils**
+```
+    /**
+     * Check if the specified ItemStack instance is on the market blacklist
+     * @param sender Player (command sender), used to detect if there is permission to bypass the blacklist
+     * @param item
+     * @return 
+     */
+    public static boolean checkItemInGlobalMarketBlacklist(CommandSender sender, ItemStack item);
+    
+    /**
+     * Check if the specified ItemStack instance is on the mailbox blacklist
+     * @param sender Player (command sender), used to detect if there is permission to bypass the blacklist
+     * @param item
+     * @return 
+     */
+    public static boolean checkItemInMailboxBlacklist(CommandSender sender, ItemStack item);
+    
+    /**
+     * Check if price over limit
+     * @param merchandiseType Merchandise's type
+     * @param group Merchant user group, use Merchant.getMerchant(Player player).getMerchantGroup() to get the group of the specified player
+     * @param currencyUnit Currency unit
+     * @param price Price/Deposit
+     * @return 
+     */
+    public static boolean checkPriceOverLimit(MerchandiseType merchandiseType, MerchantGroup group, GlobalMarketEconomy currencyUnit, double price);
+```
