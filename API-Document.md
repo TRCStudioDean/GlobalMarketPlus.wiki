@@ -170,3 +170,240 @@ Package: `studio.trc.bukkit.globalmarketplus.api`
      */
     public Map<Long, Merchandise> getMerchandisesWithUID();
 ```
+
+## Mailbox
+**studio.trc.bukkit.globalmarketplus.api.Mailbox**
+- Use Mailbox.getMailbox() to get instance.
+```
+    /**
+     * Reload mailbox data.
+     */
+    public void reloadMail();
+    
+    /**
+     * Perform self inspection on all mails (filter out all expired mails)
+     */
+    public void checkMails();
+    
+    /**
+     * Remove mail by UIDs
+     * @param mailUID 
+     */
+    public void removeMail(long... mailUID);
+    
+    /**
+     * Generate a new UID.
+     * @return 
+     */
+    public long makeMailUID();
+    
+    /**
+     * Save mailbox data.
+     * @param newKey
+     * @return Whether successful
+     */
+    public boolean saveMail(String newKey);
+    
+    /**
+     * Download mailbox data to local directory.
+     * @param file File instance
+     * @return Whether successful
+     */
+    public boolean download(File file);
+    
+    /**
+     * @return 
+     */
+    public UUID getOwnerUUID();
+    
+    /**
+     * @return 
+     */
+    public String getKey();
+    
+    /**
+     * @return 
+     */
+    public String getOwnerName();
+    
+    /**
+     * Add a new mail.
+     * @param ownerUUID Mail receiver's UUID
+     * @param ownerName Mail receiver's Name
+     * @param mailType Mail's type
+     * @param sendingTime System milliseconds of sending time
+     * @param expireTime System milliseconds of expire time
+     * @param item ItemStack instance
+     * @return ItemMail instance
+     */
+    public ItemMail addMail(UUID ownerUUID, String ownerName, ItemMailType mailType, long sendingTime, long expireTime, ItemStack item);
+    
+    /**
+     * Add a new mail.
+     * @param ownerUUID Mail receiver's UUID
+     * @param ownerName Mail receiver's Name
+     * @param mailType Mail's type
+     * @param sendingTime System milliseconds of sending time
+     * @param expireTime System milliseconds of expire time
+     * @param item ItemStack instance
+     * @param senderUUID Mail sender's UUID
+     * @param senderName Mail sender's name
+     * @return ItemMail instance
+     */
+    public ItemMail addMail(UUID ownerUUID, String ownerName, ItemMailType mailType, long sendingTime, long expireTime, ItemStack item, UUID senderUUID, String senderName);
+    
+    /**
+     * Add a new mail.
+     * @param ownerUUID Mail receiver's UUID
+     * @param ownerName Mail receiver's Name
+     * @param mailType Mail's type
+     * @param sendingTime System milliseconds of sending time
+     * @param expireTime System milliseconds of expire time
+     * @param item ItemStack instance
+     * @param senderUUID Mail sender's UUID
+     * @param senderName Mail sender's name
+     * @param amount Amount of ItemStack
+     * @return ItemMail instance
+     */
+    public ItemMail addMail(UUID ownerUUID, String ownerName, ItemMailType mailType, long sendingTime, long expireTime, ItemStack item, UUID senderUUID, String senderName, int amount);
+    
+    /**
+     * Get mail instance by UID
+     * @param uid 
+     * @return 
+     */
+    public ItemMail getItemMail(long uid);
+    
+    /**
+     * Get all mail instances
+     * @return 
+     */
+    public List<ItemMail> getItemMails();
+```
+
+## Merchant
+**studio.trc.bukkit.globalmarketplus.api.Merchant**
+- Use Merchant.getMerchant() to get instance.
+```
+    /**
+     * Reload merchant data.
+     */
+    public void reloadData();
+    
+    /**
+     * Refresh merchant data.
+     */
+    public void refreshData();
+    
+    /**
+     * Set merchant's balance of Default(UnitName) currency
+     * @param money
+     */
+    public void setDefaultBalance(double money);
+    
+    /**
+     * Get merchant's balance of Default(UnitName) currency
+     * @return 
+     */
+    public double getDefaultBalance();
+    
+    /**
+     * Get merchant's balance by designated currency unit.
+     * @param currency
+     * @return 
+     */
+    public double getBalance(GlobalMarketEconomy currency);
+    
+    /**
+     * Set merchant balance in the specified currency unit.
+     * @param currency
+     * @param money 
+     * @param recordType 
+     * @param trader
+     * @param addtional
+     * @return 
+     */
+    public boolean setBalance(GlobalMarketEconomy currency, double money, BalanceChangeType recordType, Merchant trader, String addtional);
+    
+    /**
+     * Save merchant's data.
+     * @param newKey
+     * @return Whether successful
+     */
+    public boolean saveData(String newKey);
+    
+    /**
+     * Download mailbox data to local directory.
+     * @param file File instance
+     * @return Whether successful
+     */
+    public boolean download(File file);
+    
+    /**
+     * @return 
+     */
+    public boolean isExecutingTasks();
+    
+    /**
+     * @return 
+     */
+    public UUID getPlayerUUID();
+    
+    /**
+     * @return 
+     */
+    public String getKey();
+    
+    /**
+     * @return 
+     */
+    public String getPlayerName();
+    
+    /**
+     * @return 
+     */
+    public Player getPlayer();
+    
+    /**
+     * @return 
+     */
+    public Mailbox getMailbox();
+    
+    /**
+     * @return 
+     */
+    public MerchantCache getCache();
+    
+    /**
+     * @return 
+     */
+    public MerchantProfile getProfile();
+    
+    /**
+     * @return 
+     */
+    public MerchantStore getStore();
+    
+    /**
+     * @return 
+     */
+    public MerchantGroup getGroup();
+    
+    /**
+     * @return 
+     */
+    public JSONObject serialize();
+    
+    /**
+     * Get all merchandises of merchant.
+     * @return 
+     */
+    public List<Merchandise> getMerchandises();
+    
+    /**
+     * Get all merchandises of merchant by specific type.
+     * @param merchandiseType
+     * @return 
+     */
+    public List<Merchandise> getMerchandises(MerchandiseType merchandiseType);
+```
