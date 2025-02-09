@@ -428,6 +428,27 @@ Package: `studio.trc.bukkit.globalmarketplus.api`
     public static boolean checkItemInMailboxBlacklist(CommandSender sender, ItemStack item);
     
     /**
+     * Get an instance of the category to which the item belongs.
+     * @param item
+     * @return 
+     */
+    public static Category getCategory(ItemStack item);
+    
+    /**
+     * Get an instance of the category to which the mail belongs.
+     * @param mail
+     * @return 
+     */
+    public static Category getCategory(ItemMail mail);
+    
+    /**
+     * Get an instance of the category to which the merchandise belongs.
+     * @param merchandise
+     * @return 
+     */
+    public static Category getCategory(Merchandise merchandise);
+    
+    /**
      * Check if price over limit
      * @param merchandiseType Merchandise's type
      * @param group Merchant user group, use Merchant.getMerchant(Player player).getMerchantGroup() to get the group of the specified player
