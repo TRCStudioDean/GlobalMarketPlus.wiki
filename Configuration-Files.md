@@ -5,7 +5,9 @@ NOTE: The file suffix (such as V1, V2, etc.) represents the following versions:
 - V4: 1.7.10 minecraft version.
 If no V4, that means 1.7.x - 1.8.x.
 
-Original link: [**Here**](https://github.com/TRCStudioDean/GlobalMarketPlus/tree/main/Configuration%20Files%20(English))
+Original link:  
+[**English part**](https://github.com/TRCStudioDean/GlobalMarketPlus/tree/main/Configuration%20Files%20(English))  
+[**Universal part**](https://github.com/TRCStudioDean/GlobalMarketPlus/tree/main/Configuration%20Files%20(Universal))  
 
 # Main configuration files
 *These files may not be the latest, please refer to the ones included in the latest version of the plugin for accuracy.*
