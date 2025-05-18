@@ -35,27 +35,27 @@ Original link: [**Here**](https://github.com/TRCStudioDean/GlobalMarketPlus/tree
 
 ## GUISettings
 *These files may not be the latest, please refer to the ones included in the latest version of the plugin for accuracy.*
-* [**BuyInventoryGUI.yml**](https://github.com/TRCStudioDean/GlobalMarketPlus/tree/main/Configuration%20Files%20(English)/GUISettings/BuyInventoryGUI_V1.yml)
+* [**BuyInventoryGUI.yml**](https://github.com/TRCStudioDean/GlobalMarketPlus/tree/main/Configuration%20Files%20(Universal)/GUISettings/BuyInventoryGUI_V1.yml)
   - *GUI settings of command "/market buyinventory"*
-* [**CategoryGUI.yml**](https://github.com/TRCStudioDean/GlobalMarketPlus/tree/main/Configuration%20Files%20(English)/GUISettings/CategoryGUI_V1.yml)
+* [**CategoryGUI.yml**](https://github.com/TRCStudioDean/GlobalMarketPlus/tree/main/Configuration%20Files%20(Universal)/GUISettings/CategoryGUI_V1.yml)
   - *GUI settings of command "/category gui"*
-* [**GlobalMarketGUI.yml**](https://github.com/TRCStudioDean/GlobalMarketPlus/tree/main/Configuration%20Files%20(English)/GUISettings/GlobalMarketGUI_V1.yml)
+* [**GlobalMarketGUI.yml**](https://github.com/TRCStudioDean/GlobalMarketPlus/tree/main/Configuration%20Files%20(Universal)/GUISettings/GlobalMarketGUI_V1.yml)
   - *GUI settings of command "/market gui"*
-* [**MailboxGUI.yml**](https://github.com/TRCStudioDean/GlobalMarketPlus/tree/main/Configuration%20Files%20(English)/GUISettings/MailboxGUI_V1.yml)
+* [**MailboxGUI.yml**](https://github.com/TRCStudioDean/GlobalMarketPlus/tree/main/Configuration%20Files%20(Universal)/GUISettings/MailboxGUI_V1.yml)
   - *GUI settings of command "/mailbox gui"*
-* [**MerchandiseGUI.yml**](https://github.com/TRCStudioDean/GlobalMarketPlus/tree/main/Configuration%20Files%20(English)/GUISettings/MerchandiseGUI_V1.yml)
+* [**MerchandiseGUI.yml**](https://github.com/TRCStudioDean/GlobalMarketPlus/tree/main/Configuration%20Files%20(Universal)/GUISettings/MerchandiseGUI_V1.yml)
   - *GUI settings of command "/merchandise gui"*
-* [**MerchantProfileGUI.yml**](https://github.com/TRCStudioDean/GlobalMarketPlus/tree/main/Configuration%20Files%20(English)/GUISettings/MerchantProfileGUI_V1.yml)
+* [**MerchantProfileGUI.yml**](https://github.com/TRCStudioDean/GlobalMarketPlus/tree/main/Configuration%20Files%20(Universal)/GUISettings/MerchantProfileGUI_V1.yml)
   - *GUI settings of command "/profile gui"*
-* [**MerchantStoreGUI.yml**](https://github.com/TRCStudioDean/GlobalMarketPlus/tree/main/Configuration%20Files%20(English)/GUISettings/MerchantStoreGUI_V1.yml)
+* [**MerchantStoreGUI.yml**](https://github.com/TRCStudioDean/GlobalMarketPlus/tree/main/Configuration%20Files%20(Universal)/GUISettings/MerchantStoreGUI_V1.yml)
   - *GUI settings of command "/store gui"*
-* [**MerchantStoreListGUI.yml**](https://github.com/TRCStudioDean/GlobalMarketPlus/tree/main/Configuration%20Files%20(English)/GUISettings/MerchantStoreListGUI_V1.yml)
+* [**MerchantStoreListGUI.yml**](https://github.com/TRCStudioDean/GlobalMarketPlus/tree/main/Configuration%20Files%20(Universal)/GUISettings/MerchantStoreListGUI_V1.yml)
   - *GUI settings of command "/store list [page] GUI"*
-* [**SearchGUI.yml**](https://github.com/TRCStudioDean/GlobalMarketPlus/tree/main/Configuration%20Files%20(English)/GUISettings/SearchGUI_V1.yml)
+* [**SearchGUI.yml**](https://github.com/TRCStudioDean/GlobalMarketPlus/tree/main/Configuration%20Files%20(Universal)/GUISettings/SearchGUI_V1.yml)
   - *GUI settings of command "/market search"*
-* [**SellInventoryGUI.yml**](https://github.com/TRCStudioDean/GlobalMarketPlus/tree/main/Configuration%20Files%20(English)/GUISettings/SellInventoryGUI_V1.yml)
+* [**SellInventoryGUI.yml**](https://github.com/TRCStudioDean/GlobalMarketPlus/tree/main/Configuration%20Files%20(Universal)/GUISettings/SellInventoryGUI_V1.yml)
   - *GUI settings of command "/market sellinventory"*
-* [**TransactionGUI.yml**](https://github.com/TRCStudioDean/GlobalMarketPlus/tree/main/Configuration%20Files%20(English)/GUISettings/TransactionGUI_V1.yml)
+* [**TransactionGUI.yml**](https://github.com/TRCStudioDean/GlobalMarketPlus/tree/main/Configuration%20Files%20(Universal)/GUISettings/TransactionGUI_V1.yml)
   - *GUI settings of command "/transaction gui"*
 ## Permissions
 *These files may not be the latest, please refer to the ones included in the latest version of the plugin for accuracy.*
@@ -69,35 +69,35 @@ Original link: [**Here**](https://github.com/TRCStudioDean/GlobalMarketPlus/tree
   - *Permission settings of other things*
 ## MessageConfigs
 *These files may not be the latest, please refer to the ones included in the latest version of the plugin for accuracy.*
-* [**Messages.yml**](https://github.com/TRCStudioDean/GlobalMarketPlus/tree/main/Configuration%20Files%20(English)/MessageConfigs/Messages.yml)
+* [**Messages.yml**](https://github.com/TRCStudioDean/GlobalMarketPlus/tree/main/Configuration%20Files%20(Universal)/MessageConfigs/Messages.yml)
   - *All text format, command messages are here*
 * **Items.yml**
   - *Display name of all items (different languages)*
 * ### JSONComponents (Folder)
   *All files can be freely created and deleted.*
-  * [**AdminCommands.yml**](https://github.com/TRCStudioDean/GlobalMarketPlus/tree/main/Configuration%20Files%20(English)/MessageConfigs/JSONComponents/AdminCommands.yml)
+  * [**AdminCommands.yml**](https://github.com/TRCStudioDean/GlobalMarketPlus/tree/main/Configuration%20Files%20(Universal)/MessageConfigs/JSONComponents/AdminCommands.yml)
     - *JSON components of ommand "/gmp admin"*
-  * [**CategoryCommands.yml**](https://github.com/TRCStudioDean/GlobalMarketPlus/tree/main/Configuration%20Files%20(English)/MessageConfigs/JSONComponents/CategoryCommands.yml)
+  * [**CategoryCommands.yml**](https://github.com/TRCStudioDean/GlobalMarketPlus/tree/main/Configuration%20Files%20(Universal)/MessageConfigs/JSONComponents/CategoryCommands.yml)
     - *JSON components of ommand "/gmp category"*
-  * [**GUICommands.yml**](https://github.com/TRCStudioDean/GlobalMarketPlus/tree/main/Configuration%20Files%20(English)/MessageConfigs/JSONComponents/GUICommands.yml)
+  * [**GUICommands.yml**](https://github.com/TRCStudioDean/GlobalMarketPlus/tree/main/Configuration%20Files%20(Universal)/MessageConfigs/JSONComponents/GUICommands.yml)
     - *JSON components of ommand "/gmp gui"*
-  * [**MailboxCommands.yml**](https://github.com/TRCStudioDean/GlobalMarketPlus/tree/main/Configuration%20Files%20(English)/MessageConfigs/JSONComponents/MailboxCommands.yml)
+  * [**MailboxCommands.yml**](https://github.com/TRCStudioDean/GlobalMarketPlus/tree/main/Configuration%20Files%20(Universal)/MessageConfigs/JSONComponents/MailboxCommands.yml)
     - *JSON components of ommand "/gmp mailbox"*
-  * [**MainCommands.yml**](https://github.com/TRCStudioDean/GlobalMarketPlus/tree/main/Configuration%20Files%20(English)/MessageConfigs/JSONComponents/MainCommands.yml)
+  * [**MainCommands.yml**](https://github.com/TRCStudioDean/GlobalMarketPlus/tree/main/Configuration%20Files%20(Universal)/MessageConfigs/JSONComponents/MainCommands.yml)
     - *JSON components of ommand "/gmp"*
-  * [**MarketCommands.yml**](https://github.com/TRCStudioDean/GlobalMarketPlus/tree/main/Configuration%20Files%20(English)/MessageConfigs/JSONComponents/MarketCommands.yml)
+  * [**MarketCommands.yml**](https://github.com/TRCStudioDean/GlobalMarketPlus/tree/main/Configuration%20Files%20(Universal)/MessageConfigs/JSONComponents/MarketCommands.yml)
     - *JSON components of ommand "/gmp market"*
-  * [**MerchandiseCommands.yml**](https://github.com/TRCStudioDean/GlobalMarketPlus/tree/main/Configuration%20Files%20(English)/MessageConfigs/JSONComponents/MerchandiseCommands.yml)
+  * [**MerchandiseCommands.yml**](https://github.com/TRCStudioDean/GlobalMarketPlus/tree/main/Configuration%20Files%20(Universal)/MessageConfigs/JSONComponents/MerchandiseCommands.yml)
     - *JSON components of ommand "/gmp merchandise"*
-  * [**MoneyCommands.yml**](https://github.com/TRCStudioDean/GlobalMarketPlus/tree/main/Configuration%20Files%20(English)/MessageConfigs/JSONComponents/MoneyCommands.yml)
+  * [**MoneyCommands.yml**](https://github.com/TRCStudioDean/GlobalMarketPlus/tree/main/Configuration%20Files%20(Universal)/MessageConfigs/JSONComponents/MoneyCommands.yml)
     - *JSON components of ommand "/gmp money"*
-  * [**ProfileCommands.yml**](https://github.com/TRCStudioDean/GlobalMarketPlus/tree/main/Configuration%20Files%20(English)/MessageConfigs/JSONComponents/ProfileCommands.yml)
+  * [**ProfileCommands.yml**](https://github.com/TRCStudioDean/GlobalMarketPlus/tree/main/Configuration%20Files%20(Universal)/MessageConfigs/JSONComponents/ProfileCommands.yml)
     - *JSON components of ommand "/gmp profile"*
-  * [**ReloadCommands.yml**](https://github.com/TRCStudioDean/GlobalMarketPlus/tree/main/Configuration%20Files%20(English)/MessageConfigs/JSONComponents/ReloadCommands.yml)
+  * [**ReloadCommands.yml**](https://github.com/TRCStudioDean/GlobalMarketPlus/tree/main/Configuration%20Files%20(Universal)/MessageConfigs/JSONComponents/ReloadCommands.yml)
     - *JSON components of ommand "/gmp reload"*
-  * [**StoreCommands.yml**](https://github.com/TRCStudioDean/GlobalMarketPlus/tree/main/Configuration%20Files%20(English)/MessageConfigs/JSONComponents/StoreCommands.yml)
+  * [**StoreCommands.yml**](https://github.com/TRCStudioDean/GlobalMarketPlus/tree/main/Configuration%20Files%20(Universal)/MessageConfigs/JSONComponents/StoreCommands.yml)
     - *JSON components of ommand "/gmp store"*
-  * [**TransactionCommands.yml**](https://github.com/TRCStudioDean/GlobalMarketPlus/tree/main/Configuration%20Files%20(English)/MessageConfigs/JSONComponents/TransactionCommands.yml)
+  * [**TransactionCommands.yml**](https://github.com/TRCStudioDean/GlobalMarketPlus/tree/main/Configuration%20Files%20(Universal)/MessageConfigs/JSONComponents/TransactionCommands.yml)
     - *JSON components of ommand "/gmp transaction"*
-  * [**Custom.yml**](https://github.com/TRCStudioDean/GlobalMarketPlus/tree/main/Configuration%20Files%20(English)/MessageConfigs/JSONComponents/CustomCommands.yml)
+  * [**Custom.yml**](https://github.com/TRCStudioDean/GlobalMarketPlus/tree/main/Configuration%20Files%20(Universal)/MessageConfigs/JSONComponents/CustomCommands.yml)
     - *Another special functions' JSON components*
