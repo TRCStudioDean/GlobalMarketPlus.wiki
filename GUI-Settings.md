@@ -224,6 +224,7 @@ English:
 - [*Item Enchantments*](https://github.com/TRCStudioDean/GlobalMarketPlus/wiki/GUI-Settings#Item-Enchantments)
 - [*Item Flags*](https://github.com/TRCStudioDean/GlobalMarketPlus/wiki/GUI-Settings#Item-flags)
 - [*Custom Model Data*](https://github.com/TRCStudioDean/GlobalMarketPlus/wiki/GUI-Settings#custom-model-data)
+- [*Item Model*](https://github.com/TRCStudioDean/GlobalMarketPlus/wiki/GUI-Settings#item-model)
 - [*Head Owner*](https://github.com/TRCStudioDean/GlobalMarketPlus/wiki/GUI-Settings#head-owner)
 - [*Head Textures*](https://github.com/TRCStudioDean/GlobalMarketPlus/wiki/GUI-Settings#head-textures)
 - [*Close GUI*](https://github.com/TRCStudioDean/GlobalMarketPlus/wiki/GUI-Settings#Close-GUI)
@@ -446,6 +447,21 @@ English:
 	'New Button':
 	    ...
 	    Custom-Model-Data: 100
+	    ...
+    ...	
+```
+
+### Item Model
+- This option is only valid for 1.20.2+
+- **Setting:** `Item-Model: [Name]` or `Item-Model: [NamespacedKey]:[Name]`
+- **Example:**
+```
+English:
+    ...
+    Custom-Buttons:
+	'New Button':
+	    ...
+	    Item-Model: minecraft:test
 	    ...
     ...	
 ```
