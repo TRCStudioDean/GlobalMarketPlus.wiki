@@ -1,20 +1,35 @@
 This document mainly introduces the usage of APIs in the open part of the plugin jar.  
 Package: `studio.trc.bukkit.globalmarketplus.api`  
 
----
-
-# Compass
+# Compass  
+**Conventional**  
+*studio.trc.bukkit.globalmarketplus.api*  
 - [**GlobalMarket.java**](https://github.com/TRCStudioDean/GlobalMarketPlus/wiki/API-Document#GlobalMarket)
 - [**Merchant.java**](https://github.com/TRCStudioDean/GlobalMarketPlus/wiki/API-Document#Merchant)
 - [**Mailbox.java**](https://github.com/TRCStudioDean/GlobalMarketPlus/wiki/API-Document#Mailbox)
 - [**APIUtils.java**](https://github.com/TRCStudioDean/GlobalMarketPlus/wiki/API-Document#APIUtils)
 
----
+**Events**  
+*studio.trc.bukkit.globalmarketplus.api.event*  
+- `AddItemEvent` - Triggered when the plugin gives item to the player's inventory.
+- `AuctionBidEvent` - Triggered when a player bids for a auction.
+- `AuctionEndEvent` - Triggered upon auction completion or closure.
+- `AuctionStartEvent` - Triggered when a player start an auction.
+- `MailboxDataLoadedEvent` - Triggered when loading mailbox data.
+- `MailPickupEvent` - Triggered when picking up mails.
+- `MerchandiseBuyEvent` - Triggered when putting purchasing type's merchandise on the market.
+- `MerchandiseSellEvent` - Triggered when putting selling type's merchandise on the market.
+- `MerchantDataLoadedEvent` - Triggered when loading merchant data.
+- `NewMailEvent` - Triggered when sending an mail.
+- `ProcessMerchantNoticesEvent` - Triggered when processing player notifications. (offline transaction notifications)
+- `ProcessMerchantTasksEvent` - Triggered when processing player tasks. (offline transaction money given)
+- `TransactionEvent` - Triggered when a player makes a transaction.
+- `TransactionResultEvent` - Triggered after player transaction.
 
 ## GlobalMarket
 **studio.trc.bukkit.globalmarketplus.api.GlobalMarket:**  
 - Use `GlobalMarket.getGlobalMarket()` to get instance.
-```
+```java
     /**
      * Reload market data.
      */
@@ -104,9 +119,10 @@ Package: `studio.trc.bukkit.globalmarketplus.api`
      * @param price Price/Deposit
      * @param currency Currency unit
      * @param taxed Taxed amount
+     * @param isRetail Whether is retail
      * @return Merchandise instance
      */
-    public Merchandise addMerchandise(UUID ownerUUID, String ownerName, ItemStack item, MerchandiseType merchandiseType, long uploadTime, long expireTime, double price, GlobalMarketEconomy currency, double taxed);
+    public Merchandise addMerchandise(UUID ownerUUID, String ownerName, ItemStack item, MerchandiseType merchandiseType, long uploadTime, long expireTime, double price, GlobalMarketEconomy currency, double taxed, boolean isRetail);
 
     /**
      * Add a new auction into global market.
