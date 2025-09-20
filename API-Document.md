@@ -473,4 +473,23 @@ Package: `studio.trc.bukkit.globalmarketplus.api`
      * @return 
      */
     public static boolean checkPriceOverLimit(MerchandiseType merchandiseType, MerchantGroup group, GlobalMarketEconomy currencyUnit, double price);
+
+    /**
+     * Get configuration for specified file name
+     * @param configFileName Configuration file name
+     * @return YamlConfiguration instance
+     */
+    public static YamlConfiguration getConfig(String configFileName);
+
+    /**
+     * Get the item blacklist
+     * @return
+     */
+    public static Map<String, ItemStack> getBlacklistItems();
+
+    /**
+     * Get the item collection
+     * @return
+     */
+    public static Map<String, ItemStack> getItemCollection();
 ```
