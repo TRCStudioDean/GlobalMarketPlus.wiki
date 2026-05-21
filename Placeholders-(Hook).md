@@ -130,7 +130,7 @@ Since the UID is a random UID, considering the practicality, the original search
   - Return player's UUID: `%gmpapi_merchant_uuid%`
   - Return player's name: `%gmpapi_merchant_player%`
   - Return player's balance: `%gmpapi_merchant_balance%`
-  - Return player's balance (Display): `%gmpapi_merchant_balance_fixed%`
+  - Return player's balance (Display): `%gmpapi_merchant_balance_display%`
   - Return player's group: `%gmpapi_merchant_group%`
   - Return player's mails: `%gmpapi_merchant_mails%`
   - Return player's merchandises: `%gmpapi_merchant_merchandises%`
